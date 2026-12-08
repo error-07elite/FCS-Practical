@@ -1,0 +1,143 @@
+PRACTICAL 10
+
+Introduction to Cloud Computing: IaaS, PaaS and SaaS
+
+Objective
+
+To understand the concept of cloud computing and the three major service models:
+Infrastructure as a Service, Platform as a Service and Software as a Service.
+
+   •     .
+
+Introduction
+
+                     Cloud computing refers to the delivery of computing resources
+                      such as storage, servers, networking, software and processing
+power over the internet.
+
+Instead of maintaining physical infrastructure, users can access computing resources
+from cloud service providers. Cloud computing provides flexibility, scalability and access
+to resources on demand.
+
+Cloud Computing Service Models
+
+1. Infrastructure as a Service (IaaS)
+
+IaaS provides virtualised computing resources such as virtual machines, storage and
+networking. Users can configure and manage operating systems, applications and other
+software.
+
+Examples:
+
+   •   Google Cloud Compute Engine
+
+   •   Amazon EC2
+
+   •   Microsoft Azure Virtual Machines
+
+Features:
+
+   •   Virtual machines can be created on demand.
+
+   •   Users control the operating system and applications.
+
+   •   Resources can be scaled according to requirements.
+
+   •   Infrastructure is managed by the cloud provider.
+
+2. Platform as a Service (PaaS)
+
+PaaS provides a platform for developing, deploying and managing applications without
+requiring users to manage the underlying infrastructure.
+
+Examples:
+
+   •   Google App Engine
+
+   •   Heroku
+
+   •   Azure App Service
+
+Features:
+
+   •   Provides development and deployment tools.
+
+   •   Reduces infrastructure management.
+
+   •   Supports application development and deployment.
+
+   •   Allows developers to focus on application logic.
+
+3. Software as a Service (SaaS)
+
+SaaS provides software applications through the internet. Users can access the
+software through a browser or application without installing or managing the
+underlying infrastructure.
+
+Examples:
+
+   •   Google Workspace
+
+   •   Microsoft 365
+
+   •   Salesforce
+
+Features:
+
+   •   Software is accessible through the internet.
+
+   •   Updates are generally managed by the provider.
+
+   •   Users do not manage the underlying infrastructure.
+
+   •   Applications are available through subscriptions or service plans.
+
+Comparison of Cloud Service Models
+
+Feature            IaaS                   PaaS                     SaaS
+
+                   Virtual                Application
+Service provided                                                   Ready-to-use software
+                   infrastructure         development platform
+
+User               OS, applications and                            Mainly application
+                                          Application and data
+management         data                                            usage and data
+
+Provider Hardware and Infrastructure and Infrastructure and management
+virtualisation platform software
+
+Example            Compute Engine         App Engine               Google Workspace
+
+Advantages of Cloud Computing
+
+   1. Scalability: Resources can be increased or decreased according to demand.
+
+   2. Cost efficiency: Users can avoid purchasing and maintaining physical
+      infrastructure.
+
+   3. Accessibility: Resources can be accessed from different locations.
+
+   4. Flexibility: Services can be selected according to requirements.
+
+   5. Maintenance: Providers manage much of the underlying infrastructure.
+
+Applications of Cloud Computing
+
+   •   Data storage and backup.
+
+   •   Website and application hosting.
+
+   •     Software development.
+
+   •     Online collaboration.
+
+   •     Data processing and analytics.
+
+   •     Virtual machine deployment.
+
+Result
+
+                     Cloud computing and its three major service models, IaaS, PaaS
+and SaaS, were studied. Their features, differences, advantages and applications were
+understood.

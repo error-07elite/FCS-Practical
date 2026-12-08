@@ -1,0 +1,22 @@
+CC = gcc
+CFLAGS = -Wall
+
+all: Practical_01_main
+
+Practical_01_main: Practical_01_main.o Practical_01_add.o Practical_01_sub.o Practical_01_mul.o
+	$(CC) $(CFLAGS) -o Practical_01_main Practical_01_main.o Practical_01_add.o Practical_01_sub.o Practical_01_mul.o
+
+Practical_01_main.o: Practical_01_main.c Practical_01_calc.h
+	$(CC) $(CFLAGS) -c Practical_01_main.c
+
+Practical_01_add.o: Practical_01_add.c Practical_01_calc.h
+	$(CC) $(CFLAGS) -c Practical_01_add.c
+
+Practical_01_sub.o: Practical_01_sub.c Practical_01_calc.h
+	$(CC) $(CFLAGS) -c Practical_01_sub.c
+
+Practical_01_mul.o: Practical_01_mul.c Practical_01_calc.h
+	$(CC) $(CFLAGS) -c Practical_01_mul.c
+
+clean:
+	rm -f Practical_01_main *.o

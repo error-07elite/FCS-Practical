@@ -1,0 +1,104 @@
+PRACTICAL 11
+
+Creating a Virtual Machine using Google Cloud Compute Engine
+
+Objective
+
+To understand the Google Cloud platform and create a virtual machine using Compute
+Engine. The practical also introduces basic Linux operations on a cloud virtual machine.
+
+Introduction
+
+Google Cloud is a cloud computing platform that provides services for computing,
+storage, networking, databases and application development.
+
+Compute Engine is a Google Cloud service that allows users to create and manage
+virtual machines running on Google's infrastructure.
+
+Procedure
+
+1. Access Google Cloud
+
+            1. Open the Google Cloud website.
+
+          2. Sign in using a Google account.
+
+          3. Access the Google Cloud Console.
+
+          4. Create or select a cloud project.
+
+          5. Ensure that billing and required services are enabled according to the
+             account requirements.
+
+2. Open Compute Engine
+
+   1. Navigate to Compute Engine.
+
+   2. Open the VM Instances section.
+
+   3. Select the option to create a new virtual machine.
+
+3. Configure the Virtual Machine
+
+   1. Enter a name for the VM.
+
+   2. Select the required region and zone.
+
+   3. Choose a machine type suitable for the task.
+
+   4. Select an operating system image such as Ubuntu.
+
+   5. Configure the boot disk.
+
+   6. Review the network and firewall settings.
+
+   7. Create the virtual machine.
+
+Cloud resources may incur charges depending on the configuration and usage. Use an
+eligible free-tier configuration if available, and review the billing details before creating
+resources.
+
+4. Start and Connect to the VM
+
+After the VM is created, it appears in the VM Instances list.
+
+Use the SSH option in the Google Cloud Console to connect to the virtual machine.
+
+5. Verify the Linux Environment
+
+                       Execute the following commands:
+
+uname -a
+
+whoami
+
+hostname
+
+pwd
+
+ls
+
+date
+
+These commands display system information, user identity, hostname, current
+directory, directory contents and date.
+
+6. Create a File echo "Cloud VM practical" > cloud.txt
+
+View the file: cat
+
+cloud.txt
+
+7. Check Memory
+
+free -h
+
+8. Stop the VM
+
+After completing the practical, stop the VM using the Google Cloud Console. Review
+the resource details to ensure that unnecessary resources are not left running.
+
+Result
+
+A virtual machine was created using Google Cloud Compute Engine. The VM was
+accessed through SSH, and basic Linux commands were executed successfully.

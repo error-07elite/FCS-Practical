@@ -1,0 +1,93 @@
+PRACTICAL 3
+
+Directory-Oriented Commands: cd, pwd, mkdir and rmdir
+
+Objective
+
+To learn how to create, access, navigate and remove directories using basic Linux
+commands.
+
+Introduction
+
+  Directories are used to organise files in Linux. The command line provides various
+  commands to create directories, move between them and manage their structure.
+
+Procedure
+
+                       1. Display the Current Directory
+
+The pwd command displays the path of the current working directory. pwd
+
+                       2. Create a Directory The mkdir command creates a new
+
+directory. mkdir lab
+
+To create nested directories: mkdir
+
+-p lab/experiment/files
+
+The -p option creates parent directories if required.
+
+                       3. Change Directory
+
+The cd command is used to navigate between directories.
+
+Enter a directory:
+
+cd lab
+
+Move to the parent directory:
+
+cd ..
+
+Move to the home directory:
+
+cd ~
+
+Move to the root directory: cd
+
+/
+
+4. Remove an Empty Directory
+
+The rmdir command removes an empty directory.
+
+rmdir lab
+
+If the directory contains files, the command will not remove it.
+
+To remove nested empty directories:
+
+rmdir lab/experiment/files
+
+                       Directories must be empty before they can be removed using
+                       rmdir.
+
+5. Directory Navigation Example Execute the following
+
+     commands:
+
+mkdir practice
+
+cd       practice
+
+mkdir files cd
+
+files
+
+pwd
+
+cd ..
+
+rmdir files cd
+
+..
+
+rmdir practice
+
+These commands demonstrate directory creation, navigation and removal.
+
+Result
+
+The pwd, cd, mkdir and rmdir commands were used successfully to create directories,
+navigate through the directory structure and remove empty directories.

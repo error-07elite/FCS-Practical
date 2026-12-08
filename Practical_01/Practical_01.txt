@@ -1,0 +1,326 @@
+PRACTICAL 1
+
+Installation, Configuration and Customisation of Linux; Introduction to GCC,
+Compilation, Execution and Makefile
+
+                       Objective
+
+To understand the Linux operating system, its installation and configuration, and the
+basic working of the GCC compiler. The practical also introduces compilation, program
+execution, timestamps and the use of Makefiles to automate the compilation process.
+
+Introduction:
+
+Linux is an open-source operating system widely used in computers, servers and other
+devices. It provides a command-line interface that allows users to interact with the
+system through commands. Linux is known for its flexibility, security and reliability.
+
+A Linux virtual machine can be created using VirtualBox, which allows Linux to run
+inside another operating system without replacing the existing operating system.
+
+Procedure:
+
+1. Download and install Oracle VirtualBox from its official website.
+
+2. Download an Ubuntu Linux ISO image from the official Ubuntu website.
+
+3. Open VirtualBox and click on New to create a virtual machine.
+
+4. Enter the virtual machine name and select Linux as the operating system type.
+
+5. Allocate RAM and CPU resources according to the system's available resources.
+
+6. Create a virtual hard disk for the virtual machine.
+
+7. Select the appropriate storage type and allocate the disk size.
+
+                        8. Open the virtual machine settings and attach the downloaded
+                        Ubuntu ISO file.
+
+9. Start the virtual machine and follow the installation instructions.
+
+10. Configure the language, keyboard layout, user account and other installation
+    settings.
+
+11. Complete the installation and restart the virtual machine.
+
+12. After installation, open the terminal and verify the Linux environment.
+
+Verification Commands:
+
+lsb_release -a
+
+uname -a
+
+hostname
+
+whoami
+
+date
+
+These commands display information about the Linux distribution, kernel, system
+name, current user and date.
+
+                      B. Introduction to GCC Compiler
+
+                      Introduction:
+
+GCC stands for GNU Compiler Collection. It is a compiler used to convert source code
+written in programming languages such as C and C++ into executable programs. GCC is
+widely used in Linux systems for program development and compilation.
+
+The compilation of a C program generally involves four stages:
+
+   1. Preprocessing: Processes header files, macros and preprocessor directives.
+
+   2. Compilation: Converts the preprocessed source code into assembly language.
+
+   3. Assembly: Converts assembly code into an object file.
+
+   4. Linking: Combines object files and required libraries to create the executable
+      program.
+
+Installation of GCC on Linux:
+
+GCC can be installed using the package manager in
+
+Ubuntu. Step 1: Update the package list sudo apt update
+
+This command updates the package information available to the system.
+
+Step 2: Install build-essential
+
+sudo apt install build-essential
+
+The build-essential package contains essential development tools, including GCC and
+Make.
+
+Step 3: Verify GCC installation gcc
+
+--version
+
+This command displays the installed GCC version.
+
+C. Compilation of a C Program
+
+A C program can be compiled using GCC from the Linux terminal.
+
+Procedure:
+
+   1. Open the terminal.
+
+   2. Create a C file using a text editor.
+
+   3. Write the program and save it with a .c extension.
+
+   4. Compile the program using GCC.
+
+   5. Execute the generated program.
+
+Example Program:
+
+                        Create a file named hello.c.
+
+#include <stdio.h>
+
+int main() {   printf("Hello
+
+World!\n");    return 0;
+
+}
+
+Compile the program: gcc
+
+hello.c -o hello
+
+The -o option specifies the name of the executable file.
+
+Execute the program:
+
+./hello
+
+Expected Output:
+
+Hello World!
+
+                            Compilation Stages using GCC:
+
+Preprocessing:
+
+gcc -E hello.c -o hello.i
+
+Compilation to assembly:
+
+gcc -S hello.c -o hello.s
+
+Assembly to object file:
+
+gcc -c hello.c -o hello.o
+
+Linking and executable generation:
+
+gcc hello.o -o hello
+
+These commands allow the intermediate files generated during compilation to be
+viewed and understood.
+
+D. Automating Execution using Makefile
+
+Introduction:
+
+A Makefile is used to automate the compilation of programs. It contains instructions
+that specify how source files should be compiled and linked. It is useful when a
+program contains multiple source files because it avoids the need to manually compile
+each file every time.
+
+Procedure:
+
+Create the following files in the same directory.
+
+File 1: main.c
+
+#include <stdio.h>
+
+#include "calc.h"
+
+int main() {
+
+                              int a, b, c;
+
+    printf("Welcome to main\n");
+
+a       = add(3, 4);      printf("Sum is
+
+%d\n", a);
+
+b       = sub(3, 2);
+
+printf("Subtraction is %d\n", b);
+
+c       = mul(3, 2);
+
+printf("Multiplication is %d\n", c);
+
+    return 0;
+
+}
+
+File 2: add.c
+
+#include "calc.h"
+
+int add(int a, int b) {
+
+return a + b;
+
+}
+
+File 3: sub.c
+
+                          #include "calc.h"
+
+int sub(int a, int b) {
+
+return a - b;
+
+}
+
+File 4: mul.c
+
+#include "calc.h"
+
+int mul(int a, int b) {
+
+return a * b;
+
+}
+
+File 5: calc.h int
+
+add(int, int); int
+
+sub(int, int); int
+
+mul(int, int);
+
+File 6: Makefile
+
+Create a file named Makefile without an extension.
+
+CC = gcc
+
+CFLAGS = -Wall
+
+all: main
+
+                        main: main.o add.o sub.o mul.o
+
+$(CC) $(CFLAGS) -o main main.o add.o sub.o mul.o
+
+main.o: main.c calc.h
+
+$(CC) $(CFLAGS) -c main.c
+
+add.o: add.c calc.h
+
+$(CC) $(CFLAGS) -c add.c
+
+sub.o: sub.c calc.h
+
+$(CC) $(CFLAGS) -c sub.c
+
+mul.o: mul.c calc.h
+
+$(CC) $(CFLAGS) -c mul.c
+
+clean:
+
+rm -f main *.o
+
+Execution:
+
+Run the following command to compile the program using the Makefile.
+
+make
+
+Execute the program:
+
+./main
+
+                       Expected Output:
+
+Welcome to main
+
+Sum is 7
+
+Subtraction is 1
+
+Multiplication is 6
+
+To remove the generated files: make
+
+clean
+
+E. File Timestamp Management
+
+Linux stores timestamps associated with files, which can be viewed and modified using
+various commands. Step 1: Create a file touch sample.txt
+
+The touch command creates an empty file if it does not already exist.
+
+Step 2: View file information stat sample.txt
+
+                       This command displays file details, including its size, permissions
+
+and timestamps. Step 3: Modify the timestamp touch sample.txt
+
+Running the command again updates the file's modification time.
+
+Step 4: View the updated timestamp stat sample.txt
+
+Result
+
+Linux was installed and configured in a virtual environment. GCC was installed and
+verified, C programs were compiled and executed, compilation stages were explored,
+and a Makefile was created to automate the compilation of multiple source files. File
+timestamps were also viewed and modified using Linux commands.

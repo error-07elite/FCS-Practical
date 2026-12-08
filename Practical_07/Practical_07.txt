@@ -1,0 +1,111 @@
+PRACTICAL 7
+
+Git Version Control: Repository Creation, Staging, Commits and History
+
+Objective
+
+To understand Git version control and learn how to create repositories, track files, stage
+changes, commit files and view repository history.
+
+Introduction
+
+Git is a distributed version control system used to track changes in files. It allows
+developers to maintain different versions of their projects, record changes and manage
+development work.
+
+A Git repository stores the project's version history. Files can be added to the staging
+area and committed to the repository.
+
+Procedure
+
+1.     Verify Git Installation
+
+git --version
+
+If Git is not installed:
+
+sudo    apt     update
+
+sudo apt install git
+
+2.    Configure Git Set the
+
+username: git config --global
+
+user.name "Your Name"
+
+Set the email: git config --global user.email
+
+"your_email@example.com"
+
+View the configuration:
+                      git config --list
+
+3.         Create a Git Repository
+
+Create a project directory:
+
+mkdir git_project cd
+
+git_project
+
+Initialize Git:
+
+git init
+
+This creates a Git repository in the current directory.
+
+4.         Create a File echo
+
+"Hello Git" > file.txt Check the
+
+repository status:
+
+git status
+
+The file will appear as an untracked
+
+file. 5. Add Files to the Staging Area git
+
+add file.txt To stage all changes:
+
+git add . Check
+
+the status: git
+
+status
+
+6. Commit Changes git
+
+commit -m "Initial commit"
+
+A commit records the staged changes in the repository.
+
+                       7. View Commit History
+
+git log
+
+To view a compact history:
+
+git log --oneline 8. Modify a
+
+File echo "Second line" >>
+
+file.txt
+
+Check the status:
+
+git status
+
+Stage the changes:
+
+git add file.txt
+
+Commit the changes:
+
+git commit -m "Update file"
+
+Result
+
+A Git repository was created and configured. Files were added, staged and committed
+successfully, and the commit history was viewed using Git commands.

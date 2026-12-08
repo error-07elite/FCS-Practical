@@ -1,0 +1,153 @@
+PRACTICAL 4
+
+User and System Status Commands in Linux
+
+Objective
+
+To understand and execute Linux commands related to users, system information,
+system status, command help and basic system utilities.
+
+Introduction
+
+Linux provides various commands for obtaining user information, checking system
+status, viewing resource usage and accessing command documentation. These
+commands help users understand the environment in which they are working.
+
+Procedure
+
+1. su – Switch User
+
+The su command is used to switch to another user account.
+
+su
+
+It may prompt for the password of the target user.
+
+To switch to a particular user:
+
+su username
+
+2. sudo – Execute Command with Elevated Privileges
+
+The sudo command allows authorised users to execute commands with elevated
+privileges.
+
+sudo apt update
+
+                       It is commonly used for administrative operations.
+
+3. man – Manual Pages
+
+The man command displays the manual page of a command.
+
+man ls
+
+Press q to exit the manual page.
+
+4. help – Command Help
+
+The help command provides information about shell built-in commands. help
+
+To view help for a particular built-in command:
+
+help cd
+
+5. history – Command History
+
+The history command displays previously executed commands.
+
+history
+
+To display the most recent commands:
+
+history 10
+
+6. who – Logged-In Users
+
+The who command displays information about users currently logged in.
+
+who
+
+7. whoami – Current User
+
+The whoami command displays the username of the current user.
+
+whoami
+
+8. id – User Identity Information
+
+                        The id command displays the user ID, group ID and group
+                        information.
+
+id
+
+9. uname – System Information
+
+The uname command displays information about the operating system and kernel.
+
+uname
+
+To display detailed information: uname
+
+-a
+
+10. uptime – System Uptime
+
+The uptime command displays how long the system has been running, along with
+load averages. uptime
+
+11. free – Memory Information
+
+The free command displays memory usage.
+
+free
+
+To display values in a readable format:
+
+free -h
+
+12. tty – Terminal Information
+
+The tty command displays the terminal device associated with the current session.
+
+tty
+
+13. cal – Calendar
+
+The cal command displays a calendar.
+
+cal
+
+                       To display a particular year:
+
+cal 2026
+
+14. date – Date and Time
+
+The date command displays the current date and time.
+
+date
+
+15. hostname – System Hostname
+
+The hostname command displays the name of the system.
+
+hostname
+
+16. reboot – Restart System
+
+The reboot command restarts the system. It requires appropriate permissions.
+
+sudo reboot
+
+17. clear – Clear Terminal
+
+The clear command clears the terminal screen.
+
+clear
+
+Result
+
+Various Linux user and system status commands were executed successfully. The
+commands provided information about users, system identity, uptime, memory, date,
+calendar, terminal and command documentation.

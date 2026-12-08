@@ -1,0 +1,132 @@
+PRACTICAL 13
+
+Performance Monitoring using top, htop, vmstat, iostat and free
+
+Objective
+
+To understand Linux system performance monitoring using top, htop, vmstat, iostat and
+free commands.
+
+Introduction
+
+Performance monitoring is used to examine the resource usage of a computer system.
+Linux provides various commands for monitoring CPU utilisation, memory usage,
+processes, disk activity and other system statistics.
+
+These commands help identify resource usage and understand the performance of a
+Linux system.
+
+Procedure
+
+1. Monitoring using top
+
+The top command displays real-time information about running processes and system
+resource usage.
+
+Execute:
+
+top
+
+The output generally includes:
+
+   •     CPU utilisation.
+
+   •   Memory usage.
+
+   •   Running processes.
+
+   •   Process IDs.
+
+   •   Process priority.
+
+   •   CPU and memory consumption of processes.
+
+Press q to exit.
+
+2. Monitoring using htop
+
+The htop command provides an interactive view of processes and system resource
+usage.
+
+Install htop if required:
+
+                        sudo apt update
+
+sudo apt install htop
+
+Execute:
+
+htop
+
+The interface displays CPU usage, memory usage, process information and allows
+interactive process management.
+
+Press q to exit.
+
+3. Monitoring using vmstat
+
+The vmstat command displays statistics about processes, memory, swap, system
+activity and CPU utilisation.
+
+Execute: vmstat
+
+To display statistics periodically:
+
+vmstat 2 5
+
+This displays five reports at intervals of two seconds.
+
+4. Monitoring using iostat
+
+The iostat command is used to monitor CPU and input/output statistics of storage
+devices.
+
+Install the required package if necessary:
+
+sudo apt update sudo
+
+apt install sysstat
+
+Execute: iostat
+
+                       To display extended statistics:
+
+iostat -x
+
+The command provides information about CPU usage and disk input/output
+performance.
+
+5. Monitoring using free
+
+The free command displays the system's memory usage.
+
+Execute:
+
+free
+
+For readable output:
+
+free -h
+
+The output includes total, used, free, shared, buffer/cache and available memory.
+
+6. Monitoring using Combined Commands
+
+The following commands can be used together to observe system resource usage.
+
+top htop
+
+vmstat 2
+
+5 iostat -x
+
+free -h
+
+These commands provide different views of the system and help in understanding its
+performance.
+
+Result
+
+                      Linux performance monitoring commands were executed
+successfully. CPU, memory, processes and disk input/output statistics were examined
+using top, htop, vmstat, iostat and free.

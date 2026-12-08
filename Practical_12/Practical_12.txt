@@ -1,0 +1,117 @@
+PRACTICAL 12
+
+                        Installation and Configuration of Ubuntu Virtual Machine using
+                        Oracle VirtualBox
+
+Objective
+
+To install Ubuntu Linux using Oracle VirtualBox and configure a virtual machine for basic
+Linux operations.
+
+Introduction
+
+Oracle VirtualBox is a virtualisation software that allows users to run multiple operating
+systems on a single computer. A virtual machine operates independently and uses
+allocated system resources such as RAM, CPU and storage.
+
+Ubuntu is a Linux distribution that can be installed and run inside VirtualBox.
+
+Procedure
+
+1. Install VirtualBox
+
+   1. Visit the official VirtualBox website.
+
+   2. Download the installer for the host operating system.
+
+   3. Install VirtualBox by following the setup instructions.
+
+2. Download Ubuntu ISO
+
+               1. Visit the official Ubuntu website.
+
+               2. Download the required Ubuntu ISO image.
+
+             3. Save the ISO file to an accessible location.
+
+3. Create a Virtual Machine
+
+   1. Open VirtualBox.
+
+   2. Click New.
+
+   3. Enter the name of the virtual machine.
+
+   4. Select Linux as the operating system type.
+
+   5. Select Ubuntu as the version.
+
+   6. Configure the RAM and processor allocation.
+
+   7. Create a virtual hard disk.
+
+4. Configure the Virtual Machine
+
+   1. Open the VM settings.
+
+   2. Check the system configuration.
+
+   3. Configure the display settings.
+
+   4. Open the storage section.
+
+   5. Attach the Ubuntu ISO image to the virtual optical drive.
+
+   6. Review the settings and save them.
+
+5. Start the Virtual Machine
+
+   1. Start the virtual machine.
+
+   2. Select the Ubuntu installation option.
+
+     3. Follow the installation wizard.
+
+     4. Configure the language, keyboard and user account.
+
+     5. Complete the installation.
+
+     6. Restart the VM
+
+After installation, restart the virtual machine. If necessary, remove the installation
+ISO from the virtual drive so the VM boots from its installed operating system. 7.
+Verify Installation
+
+Open the terminal and
+
+execute: uname -a lsb_release
+
+-a
+
+whoami
+
+date
+
+8. Perform Basic Linux Operations
+
+Create a directory:
+
+mkdir     virtual_lab
+
+Enter the directory:
+
+cd virtual_lab
+
+Create a file:
+
+touch test.txt
+
+Display the file:
+
+ls
+
+Result
+
+Ubuntu Linux was installed and configured successfully using Oracle VirtualBox. The
+virtual machine was started, the installation was verified and basic Linux commands
+were executed.

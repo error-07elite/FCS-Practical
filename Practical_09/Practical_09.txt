@@ -1,0 +1,108 @@
+PRACTICAL 9
+
+GitHub Remote Repository Synchronisation using Git
+
+Objective
+
+To understand how Git is used to synchronise local repositories with remote
+repositories hosted on GitHub.
+
+Introduction
+
+GitHub is an online platform that hosts Git repositories. It allows developers to store
+projects online, collaborate with others and maintain project history.
+
+Git is used locally to manage changes, while GitHub provides a remote repository that
+can be synchronised with the local repository.
+
+Procedure
+
+1. Create a GitHub Account
+
+                       Visit the official GitHub website and sign in or create an account.
+
+2. Create a Remote Repository
+
+    1. Open GitHub.
+
+    2. Click the option to create a new repository.
+
+    3. Enter the repository name.
+
+    4. Select the appropriate visibility.
+
+    5. Create the repository.
+
+3. Create a Local Repository mkdir github_project cd
+
+   github_project
+
+git init Create
+
+a file:
+
+echo "My GitHub project" > README.md
+
+4. Stage and Commit Files git add .
+
+                          git commit -m "Initial commit" 5.
+
+Connect the Local Repository to GitHub
+
+Copy the repository URL from GitHub. git remote add origin
+
+https://github.com/USERNAME/REPOSITORY.git
+
+Replace USERNAME and REPOSITORY with the actual values.
+
+Check the remote:
+
+git remote -v
+
+6. Push Files to GitHub
+
+Set the main branch: git
+
+branch -M main Push
+
+the changes:
+
+git push -u origin main
+
+GitHub may require authentication through a browser, token or other supported
+authentication method.
+
+7. Modify and Push Changes
+
+Modify a file:
+
+echo "Updated content" >> README.md
+
+Stage and commit: git add
+
+README.md git commit -m
+
+"Update README"
+
+Push the changes:
+
+git push
+
+8. Clone a Repository
+
+                        To clone an existing repository:
+
+git clone https://github.com/USERNAME/REPOSITORY.git
+
+The repository is downloaded into a local directory.
+
+9. Pull Remote Changes git pull origin main
+
+This command retrieves and integrates changes from the remote main branch into the
+local branch. If local and remote changes conflict, Git may require manual conflict
+resolution.
+
+Result
+
+A local Git repository was connected to GitHub. Files were committed and pushed to
+the remote repository, and cloning and pulling operations were demonstrated.

@@ -1,0 +1,127 @@
+PRACTICAL 5
+
+Process Creation and Management using fork(), exec() and wait()
+
+Objective
+
+                        To understand process creation and management in Linux using
+                        the fork(), exec() and wait() system calls.
+
+Introduction
+
+A process is an instance of a program that is currently being executed. Linux allows
+processes to create other processes using system calls.
+
+The fork() system call creates a new child process. The child process initially receives a
+copy of the parent's process environment.
+
+The exec() family of functions replaces the current process image with another
+program.
+
+The wait() system call allows a parent process to wait for the termination of a child
+process.
+
+Procedure
+
+1. Create a C Program
+
+Create a file named process.c.
+
+#include <stdio.h>
+
+#include <unistd.h>
+
+#include <sys/wait.h>
+
+int main() {
+
+                             pid_t pid;
+
+    pid = fork();
+
+    if (pid < 0) {
+
+printf("Fork failed\n");
+
+    }
+
+    else if (pid == 0) {     printf("Child
+
+process\n");          printf("Child PID:
+
+%d\n", getpid());          printf("Parent PID:
+
+%d\n", getppid());
+
+    }   else {       wait(NULL);
+
+printf("Parent process\n");
+
+printf("Parent PID: %d\n", getpid());
+
+printf("Child PID: %d\n", pid);
+
+    }
+
+    return 0;
+
+}
+
+2. Compile the Program
+
+                       gcc process.c -o process
+
+3. Execute the Program
+
+./process
+
+The child process is created using fork(). The parent process waits for the child to finish
+before printing its information.
+
+Using exec()
+
+The exec() system call replaces the current process with another program. If exec()
+succeeds, the statements following it in the same process image are not executed.
+
+Create a file named exec_demo.c.
+
+#include <stdio.h>
+
+#include <unistd.h>
+
+int main() {
+
+printf("Before exec\n");
+
+    execl("/bin/ls", "ls", "-l", (char *)NULL);
+
+    perror("exec failed");
+
+return 1;
+
+}
+
+Compile:
+
+gcc exec_demo.c -o exec_demo
+
+Execute:
+
+./exec_demo
+
+The program first prints a message and then executes the ls command. The perror
+statement is reached only if exec fails.
+
+Using wait()
+
+The wait() system call is used by a parent process to wait for a child process to
+terminate.
+
+The fork() example above uses: wait(NULL);
+
+This statement allows the parent process to wait for the child to finish.
+
+Result
+
+The fork(), exec() and wait() system calls were used to understand process creation,
+program replacement and synchronisation between parent and child processes.

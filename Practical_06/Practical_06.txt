@@ -1,0 +1,162 @@
+PRACTICAL 6
+
+Linux Memory Management: free, vmstat, malloc() and sbrk()
+
+Objective
+
+                       To understand memory monitoring in Linux using free and
+                       vmstat and to explore dynamic memory allocation in C using
+malloc() and sbrk().
+
+Introduction
+
+Memory management is an important part of an operating system. Linux manages
+physical memory, virtual memory and memory allocated to processes.
+
+Commands such as free and vmstat help in monitoring system memory usage. In C,
+dynamic memory allocation allows programs to allocate memory during execution.
+
+Procedure
+
+1. View Memory using free
+
+Execute:
+
+free
+
+To display memory information in a human-readable format:
+
+free -h
+
+The command displays total, used, free, shared, buffer/cache and available memory.
+
+2. Monitor Memory using vmstat
+
+Execute: vmstat
+
+To display updated statistics at regular intervals: vmstat
+
+25
+
+This command displays system statistics every two seconds for five reports.
+
+                           The output includes information about processes, memory,
+                           swap, input/output, system activity and CPU usage.
+
+Dynamic Memory Allocation using malloc()
+
+The malloc() function allocates memory dynamically during program execution.
+
+Create a file named memory.c.
+
+#include <stdio.h>
+
+#include <stdlib.h>
+
+int main() {
+
+int    *ptr;
+
+int n = 5;
+
+  ptr = (int *)malloc(n * sizeof(int));
+
+  if (ptr == NULL) {              printf("Memory
+
+allocation failed\n");            return 1;
+
+  }
+
+  for (int i = 0; i < n; i++) {
+
+ptr[i] = i + 1;
+
+  }
+
+                               printf("Allocated values:\n");
+
+    for (int i = 0; i < n; i++) {
+
+printf("%d ", ptr[i]);
+
+    }
+
+    printf("\n");
+
+    free(ptr);
+
+    return 0;
+
+}
+
+Compilation:
+
+gcc memory.c -o memory
+
+Execution:
+
+./memory
+
+Expected Output:
+
+Allocated values:
+
+12345
+
+The malloc() function allocates memory for five integers. The allocated memory is
+released using free().
+
+Using sbrk()
+
+                      The sbrk() function is a Unix/Linux system call interface used to
+                      query or change the process break, which is related to the size of
+the process's data segment.
+
+Create a file named sbrk_demo.c.
+
+#include <stdio.h>
+
+#include <unistd.h>
+
+int main() {
+
+void *before;
+
+void *after;
+
+  before = sbrk(0);
+
+  printf("Program break before: %p\n", before);
+
+  if (sbrk(1024) == (void *)-1) {
+
+perror("sbrk");       return 1;
+
+  }
+
+    after = sbrk(0);
+
+    printf("Program break after: %p\n", after);
+
+    return 0;
+
+}
+
+Compile:
+
+gcc sbrk_demo.c -o sbrk_demo
+
+Execute:
+
+./sbrk_demo
+
+The program displays the process break before and after requesting an increase of 1024
+bytes. The actual behaviour depends on the operating system and runtime
+environment. sbrk() is a legacy interface and should not generally be used in modern
+application code.
+
+Result
+
+Memory monitoring commands free and vmstat were executed successfully. Dynamic
+memory allocation was demonstrated using malloc(), and the process break was
+explored using sbrk().

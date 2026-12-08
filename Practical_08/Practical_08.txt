@@ -1,0 +1,121 @@
+PRACTICAL 8
+
+Basic Linux Command-Line Operations and File Management
+
+Objective
+
+To perform basic Linux command-line operations and manage files using commands for
+navigation, creation, viewing, editing, permissions and file information.
+
+Introduction
+
+Linux provides command-line utilities that allow users to interact with files and
+directories. These commands are useful for creating, editing, viewing and managing
+files.
+
+Procedure
+
+1.    Display the
+
+Current Working
+
+Directory pwd
+
+The command displays the current directory path.
+
+2.    List Files ls
+
+                         Detailed listing:
+
+ls -l
+
+Hidden files:
+
+ls -a
+
+3.      Create a
+
+Directory mkdir
+
+lab_files Enter the
+
+directory:
+
+cd lab_files 4.
+
+Create Files
+
+touch file1.txt
+
+touch file2.txt
+
+The touch command creates files or updates their timestamps.
+
+5. Write Content to a File echo
+
+     "Linux command line" > file1.txt
+
+The > operator writes content to a file and overwrites its existing contents.
+
+To append content:
+
+echo "Second line" >> file1.txt
+
+The >> operator appends content to a file.
+
+6. View File Contents cat file1.txt
+
+To display line numbers:
+
+nl file1.txt
+
+7. Copy and Move Files
+
+cp file1.txt file3.txt
+
+Move or rename:
+
+mv file2.txt renamed.txt
+
+8. File Permissions
+
+Linux files have permissions for the owner, group and other users. These permissions
+include read, write and execute.
+
+View permissions:
+
+ls -l
+
+Change permissions:
+
+chmod 644 file1.txt
+
+The numeric value 644 represents read and write permissions for the owner and read
+permissions for group and others.
+
+9. File Information stat file1.txt
+
+The command displays file metadata such as size, permissions and timestamps.
+
+10. Remove Files and Directories
+
+Remove the remaining files:
+
+rm file1.txt renamed.txt Move
+
+to the parent directory:
+
+cd ..
+
+Remove the empty directory:
+
+rmdir lab_files
+
+                       The rmdir command removes the directory after all its files have
+                       been deleted.
+
+Result
+
+Basic Linux command-line operations were performed successfully. Files and directories
+were created, viewed, copied, moved, renamed and removed. File permissions and
+metadata were also examined.
